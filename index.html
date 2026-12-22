@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Portfolio</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial;background:#f5f3ff;color:#222}
+header{background:#1e1b4b;color:white;padding:20px 8%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap}
+header h2{color:#c4b5fd}
+nav{display:flex;gap:20px}
+a{color:white;text-decoration:none}
+nav a:hover{color:#c4b5fd}
+
+.home{text-align:center;padding:90px 20px;background:linear-gradient(135deg,#312e81,#7c3aed);color:white}
+.home h1{font-size:40px;margin-bottom:15px}
+.home span{color:#facc15}
+.home p{margin-bottom:25px}
+.btn{background:#facc15;color:#222;padding:12px 25px;border-radius:25px}
+.btn:hover{background:white}
+
+section{padding:45px 8%;text-align:center}
+h2{color:#5b21b6;margin-bottom:25px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:white;padding:25px;border-radius:12px;box-shadow:0 3px 12px #0002;transition:.3s}
+.card:hover{transform:translateY(-7px);background:#ede9fe}
+.card h3{color:#6d28d9;margin-bottom:10px}
+.contact{background:#ede9fe}
+footer{background:#1e1b4b;color:white;text-align:center;padding:18px}
+
+@media(max-width:600px){
+header{flex-direction:column;gap:15px}
+nav{flex-wrap:wrap;justify-content:center}
+.home h1{font-size:30px}
+.grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h2>My Portfolio</h2>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<div class="home" id="home">
+<p>WELCOME TO MY PORTFOLIO</p>
+<h1>Hello, I'm <span>Gorla Yaswanthi sowmya</span></h1>
+<p>Computer Science Student | Future Developer</p>
+<a class="btn" href="#contact">Contact Me</a>
+</div>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am a Computer Science student passionate about coding,
+web development and exploring new technologies.</p>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+<div class="grid">
+<div class="card"><h3>Programming</h3>Java, C</div>
+<div class="card"><h3>Web Development</h3>HTML, CSS</div>
+<div class="card"><h3>Tools</h3>Git, GitHub</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+<div class="grid">
+<div class="card"><h3>Portfolio</h3>Personal responsive website</div>
+<div class="card"><h3>Student Management</h3>Student information project</div>
+<div class="card"><h3>Project 3</h3>Tripwise-AI trip settler</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<h2>Contact Me</h2>
+<p>Email: gorlasowmya6@gmail.com</p>
+<p>GitHub: Sowmyaaa@29</p>
+<p>LinkedIn: sowmyagorlalinkdin.com</p>
+</section>
+
+<footer>© 2026 Your Name | All Rights Reserved</footer>
+
+</body>
+</html>
