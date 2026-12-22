@@ -2,32 +2,65 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Flexbox Example</title>
-    <style>
-        .container {
-            display: flex;
-            justify-content: space-around;
-            background-color: lightblue;
-            padding: 20px;
-        }
-
-        .box {
-            background-color: orange;
-            padding: 30px;
-            margin: 10px;
-            text-align: center;
-        }
-    </style>
+<title>Registration Form</title>
+<style>
+body {
+    background: lightblue;
+    font-family: Arial;
+}
+.container {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+}
+img {
+    width: 250px;
+    height: 130px;
+    border-radius: 15px;
+}
+input, select {
+    width: 90%;
+    padding: 8px;
+    margin: 5px;
+    border-radius: 8px;
+}
+button {
+    background: green;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+</style>
 </head>
 <body>
 
-    <h2 align="center">Flexbox Example</h2>
+<div class="container">
 
-    <div class="container">
-        <div class="box">Box 1</div>
-        <div class="box">Box 2</div>
-        <div class="box">Box 3</div>
-    </div>
+<a href="Screenshot.webp" target="_blank">
+<img src="Screenshot.webp" alt="Runway Image">
+</a>
 
+<h2>Registration Form</h2>
+
+<form>
+<input type="text" placeholder="Enter Name"><br>
+<input type="email" placeholder="Enter Email"><br>
+<input type="password" placeholder="Enter Password"><br>
+<input type="text" placeholder="Enter Phone"><br>
+
+<select>
+<option>Select Course</option>
+<option>CSE</option>
+<option>ECE</option>
+<option>EEE</option>
+</select><br><br>
+
+<button>Register</button>
+</form>
+
+</div>
 </body>
 </html>
